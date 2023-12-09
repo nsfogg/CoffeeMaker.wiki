@@ -26,22 +26,22 @@ There are currently three roles in the CoffeeMaker system that will require auth
 
 User Roles 
 * Modified Display Menu 
-  * [Use Case 1: Display Menu](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Use-Case-1:-Display-Menu)
+  * [Use Case 1: Display Menu](https://github.com/nsfogg/CoffeeMaker/wiki/Use-Case-1:-Display-Menu)
 * View/Fulfill Bev Orders 
-  * [Use Case 8: Account Creation](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Use-Case-8:-Account-Creation)
-  * [Use Case 9: User Authentication](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Use-Case-9:-User-Authentication)
-  * [Use Case 10: View and Fulfill Beverage Orders](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Use-Case-10:-View-and-Fulfill-Beverage-Orders)
+  * [Use Case 8: Account Creation](https://github.com/nsfogg/CoffeeMaker/wiki/Use-Case-8:-Account-Creation)
+  * [Use Case 9: User Authentication](https://github.com/nsfogg/CoffeeMaker/wiki/Use-Case-9:-User-Authentication)
+  * [Use Case 10: View and Fulfill Beverage Orders](https://github.com/nsfogg/CoffeeMaker/wiki/Use-Case-10:-View-and-Fulfill-Orders)
 * Customer order pick up
-  * [Use Case 12: Customer Order Pickup](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Use-Case-12:-Customer-Order-Pickup)
+  * [Use Case 12: Customer Order Pickup](https://github.com/nsfogg/CoffeeMaker/wiki/Use-Case-12:-Customer-Order-Pickup)
 * Order History
-  * [Use Case 11: Order History](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Use-Case-11:-Order-History)
+  * [Use Case 11: Order History](https://github.com/nsfogg/CoffeeMaker/wiki/Use-Case-11:-Order-History)
 
 Extra Credit
 * Additional User Role (Manager Role)
   * [Use Case 8: Account Creation](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Use-Case-8:-Account-Creation)
   * [Use Case 9: User Authentication](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Use-Case-9:-User-Authentication)
 * Anonymous Orders
-  * [Use Case 13: Anonymous Orders](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Use-Case-13:-Anonymous-Orders) 
+  * [Use Case 13: Anonymous Orders](https://github.com/nsfogg/CoffeeMaker/wiki/Use-Case-13:-Anonymous-Orders) 
 
 ### Non-Functional Requirements
 ***
