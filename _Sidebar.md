@@ -7,7 +7,6 @@
   * [Iteration 2A Tasks](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Iteration-2A-Tasks)
   * [Iteration 2B Tasks](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Iteration-2B-Tasks)
 * [Developers' Guide](https://github.com/nsfogg/CoffeeMaker/wiki/Developers'-Guide)
-* [Users' Guide](https://github.com/nsfogg/CoffeeMaker/wiki/Users'-Guide)
 * [System Test Plan](https://github.com/nsfogg/CoffeeMaker/wiki/System-Test-Plan)
 * [Design Decisions](https://github.com/nsfogg/CoffeeMaker/wiki/Design-Decisions)
 * [REST API](https://github.com/nsfogg/CoffeeMaker/wiki/REST-API)
