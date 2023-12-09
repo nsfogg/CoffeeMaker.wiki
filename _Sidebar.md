@@ -11,7 +11,7 @@
 * [Privacy Policy](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Privacy-Policy)
 * [System Test Plan](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/System-Test-Plan)
 * [Design Decisions](https://github.com/nsfogg/CoffeeMaker/wiki/Design-Decisions)
-* [REST API](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/REST-API)
+* [REST API](https://github.com/nsfogg/CoffeeMaker/wiki/REST-API)
 * [Requirements](https://github.com/nsfogg/CoffeeMaker/wiki/Requirements)
   * [Use Case 1: Display Menu](https://github.com/nsfogg/CoffeeMaker/wiki/Use-Case-1:-Display-Menu)
   * [Use Case 8: Account Creation](https://github.com/nsfogg/CoffeeMaker/wiki/Use-Case-8:-Account-Creation)
