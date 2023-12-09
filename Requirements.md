@@ -38,8 +38,8 @@ User Roles
 
 Extra Credit
 * Additional User Role (Manager Role)
-  * [Use Case 8: Account Creation](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Use-Case-8:-Account-Creation)
-  * [Use Case 9: User Authentication](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Use-Case-9:-User-Authentication)
+  * [Use Case 8: Account Creation](https://github.com/nsfogg/CoffeeMaker/wiki/Use-Case-8:-Account-Creation)
+  * [Use Case 9: User Authentication](https://github.com/nsfogg/CoffeeMaker/wiki/Use-Case-9:-User-Authentication)
 * Anonymous Orders
   * [Use Case 13: Anonymous Orders](https://github.com/nsfogg/CoffeeMaker/wiki/Use-Case-13:-Anonymous-Orders) 
 
@@ -56,11 +56,3 @@ Create a logo for our CoffeeMaker system which can be seen on the page. We also 
 ### Constraints
 ***
 The Implementation of CoffeeMaker must be Java. The database must be MySQL. The frontend must be AngularJS. The frontend and backend must interact using SpringBoot and Hibernate. Unit tests must be written in JUnit. 
-
-### Planned Extra Credit
-***
-* Add Checkstyle Badge
-* Additional User Role
-* Anonymous Orders
-* Order History
-* Privacy Policy
