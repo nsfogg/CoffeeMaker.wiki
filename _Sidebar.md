@@ -10,7 +10,7 @@
 * [Users' Guide](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Users'-Guide)
 * [Privacy Policy](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Privacy-Policy)
 * [System Test Plan](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/System-Test-Plan)
-* [Design Decisions](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Design-Documents)
+* [Design Decisions](https://github.com/nsfogg/CoffeeMaker/wiki/Design-Decisions)
 * [REST API](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/REST-API)
 * [Requirements](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Requirements)
   * [Use Case 1: Display Menu](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Use-Case-1:-Display-Menu)
