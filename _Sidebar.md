@@ -1,11 +1,4 @@
 ### CoffeeMaker
-
-* [Project Management Plan](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Project-Management-Plan)
-  * [Iteration 0 Tasks](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Iteration-0-Tasks)
-  * [Iteration 1A Tasks](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Iteration-1A-Tasks)
-  * [Iteration 1B Tasks](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Iteration-1B-Tasks)
-  * [Iteration 2A Tasks](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Iteration-2A-Tasks)
-  * [Iteration 2B Tasks](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/Iteration-2B-Tasks)
 * [Developers' Guide](https://github.com/nsfogg/CoffeeMaker/wiki/Developers'-Guide)
 * [System Test Plan](https://github.com/nsfogg/CoffeeMaker/wiki/System-Test-Plan)
 * [Design Decisions](https://github.com/nsfogg/CoffeeMaker/wiki/Design-Decisions)
