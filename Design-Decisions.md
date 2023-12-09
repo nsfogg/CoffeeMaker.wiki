@@ -15,25 +15,26 @@ We have decided to implement a series of DTO (Data Transfer Objects) as only one
 Additionally, we have modified our logic, particularly with getting a user's list of orders. We have simplified all information to be present within the getOrders method to allow for the front end to properly connect and obtain the specific information they need about a user's information and order. This change caused our API logic to be modified to call a PUT request rather than a GET request to bypass the request body parameter and access the user's information manually. 
 
 ### Frontend Design Elements
-[[https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/blob/032fcd2b0dec376030b7186110d00ace4e803f0b/CoffeeMakerTeam/images/frontend_designs/UC1_9FEDesign.png]]
-[[https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/blob/032fcd2b0dec376030b7186110d00ace4e803f0b/CoffeeMakerTeam/images/frontend_designs/UC8FEDesign.png]]
-[[https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/blob/032fcd2b0dec376030b7186110d00ace4e803f0b/CoffeeMakerTeam/images/frontend_designs/UC10FEDesign.png]]
-[[https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/blob/032fcd2b0dec376030b7186110d00ace4e803f0b/CoffeeMakerTeam/images/frontend_designs/UC11FEDesign.png]]
-[[https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/blob/032fcd2b0dec376030b7186110d00ace4e803f0b/CoffeeMakerTeam/images/frontend_designs/UC12FEDesign.png]]
-[[https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/blob/032fcd2b0dec376030b7186110d00ace4e803f0b/CoffeeMakerTeam/images/frontend_designs/UC13FEDesign.png]]
+![](https://github.com/nsfogg/CoffeeMaker/blob/55-fix-javadoc-and-checkstyle-errors/CoffeeMakerTeam/images/frontend_designs/UC1_9FEDesign.png)
+![](https://github.com/nsfogg/CoffeeMaker/blob/55-fix-javadoc-and-checkstyle-errors/CoffeeMakerTeam/images/frontend_designs/UC8FEDesign.png)
+![](https://github.com/nsfogg/CoffeeMaker/blob/55-fix-javadoc-and-checkstyle-errors/CoffeeMakerTeam/images/frontend_designs/UC11%20Wireframe.png)
+![](https://github.com/nsfogg/CoffeeMaker/blob/55-fix-javadoc-and-checkstyle-errors/CoffeeMakerTeam/images/frontend_designs/UC11FEDesign.png)
+![](https://github.com/nsfogg/CoffeeMaker/blob/55-fix-javadoc-and-checkstyle-errors/CoffeeMakerTeam/images/frontend_designs/UC12FEDesign.png)
+![](https://github.com/nsfogg/CoffeeMaker/blob/55-fix-javadoc-and-checkstyle-errors/CoffeeMakerTeam/images/frontend_designs/UC13FEDesign.png)
 ### Backend Design Elements 
 
 __Static Design UML__
 
-[[https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/blob/main/CoffeeMakerTeam/images/CoffeeMakerV3.0.png]]
+![](https://github.com/nsfogg/CoffeeMaker/blob/55-fix-javadoc-and-checkstyle-errors/CoffeeMakerTeam/images/CoffeeMakerV3.0.png)
 
 __Dynamic Design For Make Coffee Use Case__
 
-[[https://github.com/CoffeeMaker/blob/main/CoffeeMakerTeam/images/dynamicDesignMakeCoffee.png]]
+![](https://github.com/nsfogg/CoffeeMaker/blob/55-fix-javadoc-and-checkstyle-errors/CoffeeMakerTeam/images/dynamicDesignMakeCoffee.png)
 
 __Dynamic Design For Create User Use Case__
 
-[[https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/blob/subteam_backend/CoffeeMakerTeam/images/DynamicDesign_CreatAccount.png]]
+![](https://github.com/nsfogg/CoffeeMaker/blob/55-fix-javadoc-and-checkstyle-errors/CoffeeMakerTeam/images/DynamicDesign_CreatAccount.png)
 
 __Dynamic Design For Log In Use Case__
-![Dynamic Design for log in](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/blob/717ae434526ba2fca092e3679daaca3afc086b8e/CoffeeMakerTeam/images/Log-in-Dynamic%20DesignV1.1.png)
+
+![](https://github.com/nsfogg/CoffeeMaker/blob/55-fix-javadoc-and-checkstyle-errors/CoffeeMakerTeam/images/Log-in-Dynamic%20DesignV1.1.png)
