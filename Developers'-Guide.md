@@ -62,7 +62,7 @@ After finishing the initial configuration and your CoffeeMaker application is wo
 After the project is pushed to Github, the other team member should clone the repository and import the CoffeeMaker to their workspace following the instructions starting with "Import CoffeeMaker into Eclipse System". The other team members must import as a Maven project and set up your database properties in MySQL.
 
 ## CoffeeMaker REST API Information
-When developing API endpoints for CoffeeMaker, it is important to ensure that the object you intend to manipulate is there. To see a list of our applications API please visit [REST API](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-204-1/wiki/REST-API)
+When developing API endpoints for CoffeeMaker, it is important to ensure that the object you intend to manipulate is there. To see a list of our applications API please visit [REST API](https://github.com/nsfogg/CoffeeMaker/wiki/REST-API)
 
 ## Test Naming Conventions
 All unit tests must contain **Test**, either preceding or following their unique names. For example "TestRecipe" and "ApiRecipeTest". This is to ensure unit tests will run via the surefire plugin. 
